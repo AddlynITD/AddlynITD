@@ -10,7 +10,7 @@
 ### 🚀 Tentang Saya
 - 💻 Fokus mengembangkan **aplikasi desktop** (VB.NET, C#) dan **aplikasi web**
 - 📊 Sedang mendalami **Data Science & AI**
-- 🌱 Saat ini belajar: [isi topik yang lagi dipelajari]
+- 🌱 Saat ini belajar: Visual Basic 6.0
 - 📫 Hubungi saya: addlynsalamaswanda@gmail.com
 
 ---
